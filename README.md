@@ -38,6 +38,10 @@ and slice ID array with it. Super boring implementation.
 Gonna go back and clean what I have up a bit; probably make a `__main__`
 statement like I ended up doing for the rest of them.
 
+> UPDATE: No I'm not. I just made more arrays to show the top 3 and bottom 3 at
+> once instead of changing the sign inside `argsort`. It really is just a boring
+> implementation.
+
 ## Day 2: Distance from Waypoint Sequences
 
 This, on the other hand, I thought was a pretty interesting approach. I do all
