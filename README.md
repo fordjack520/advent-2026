@@ -75,3 +75,18 @@ move the most if you just do full loops repeatedly. Then you move `N_STATES - 1`
 units by going to the second-farthest point, so it's blocks of full loops broken
 up by almost full loops. Didn't want to reinvent the wheel on the sort, so just
 defined a custom lambda for `sorted` and let that do its thing.
+
+## Day 3: Count Squares in Map
+
+
+
+## Day 4: Print Barcodes with Minimal Instructions
+
+
+
+## Day 5: Microwave with Three or Fewer Button Presses
+
+
+
+## Day 6: Exact Middle of Lighting Grid
+
