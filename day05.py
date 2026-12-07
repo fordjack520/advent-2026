@@ -9,7 +9,7 @@ if __name__ == "__main__":
     test_cnt = sum_in_three(test_mic)
     assert test_cnt == test_exp, f"Expected {test_exp}, got {test_cnt}"
 
-    with open("inputs/day5.txt", 'r') as f:
+    with open("inputs/day05.txt", 'r') as f:
         input_mic = f.readline().rstrip("\n")
 
     total_num = sum_in_three(input_mic)

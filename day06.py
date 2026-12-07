@@ -9,7 +9,7 @@ if __name__ == "__main__":
 
     assert test_locid == test_expid, f"Expected {test_expid}, got {test_locid}"
 
-    with open("inputs/day6.txt", 'r') as f:
+    with open("inputs/day06.txt", 'r') as f:
         input_conns = [line.rstrip("\n") for line in f]
 
     middle_id = find_middle(input_conns)

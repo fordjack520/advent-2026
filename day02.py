@@ -49,7 +49,7 @@ def transform_and_dist(str_in: str):
 
 
 if __name__ == "__main__":
-    with open("inputs/day2.txt", 'r') as f:
+    with open("inputs/day02.txt", 'r') as f:
         input_str = f.readline()
 
     test_strs = ['roygbv', 'vbgyor', 'vvvvvv']

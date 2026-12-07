@@ -11,7 +11,7 @@ if __name__ == "__main__":
         count = count_instructions(barcode)
         assert expected == count, f"For barcode {barcode}, expected {expected}, got {count}"
 
-    with open("inputs/day4.txt", 'r') as f:
+    with open("inputs/day04.txt", 'r') as f:
         input_strs = [line.rstrip("\n") for line in f]
 
     counts = [count_instructions(line) for line in input_strs]

@@ -1,6 +1,6 @@
 import numpy as np
 
-arr = np.genfromtxt("inputs/day1.txt", delimiter="\n")
+arr = np.genfromtxt("inputs/day01.txt", delimiter="\n")
 
 ids, counts = np.unique(arr, return_counts=True)
 
