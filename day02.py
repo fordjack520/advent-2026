@@ -1,18 +1,13 @@
-LOC = {
-    'r': 0,
-    'o': 1,
-    'y': 2,
-    'g': 3,
-    'b': 4,
-    'v': 5
-}
+SEQ = 'roygbv'
+
+LOC = {pt: idx for idx, pt in enumerate(SEQ)}
 
 N_STATES = len(LOC)
 
 pattern = {
     start: {
-        end: ((LOC[end] + N_STATES) - LOC[start]) % N_STATES if start != end else N_STATES for end in LOC.keys()
-    } for start in LOC.keys()
+        end: ((LOC[end] + N_STATES) - LOC[start]) % N_STATES if start != end else N_STATES for end in SEQ
+    } for start in SEQ
 }
 
 def robot_dist(str_in: str):
@@ -21,7 +16,7 @@ def robot_dist(str_in: str):
     dist = 0
 
     for i, char in enumerate(str_in):
-        if char not in LOC.keys():
+        if char not in SEQ:
             continue
         dist += pattern[location][char]
         location = char

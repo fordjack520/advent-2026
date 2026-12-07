@@ -73,6 +73,11 @@ constant time method anyway, but the vibes are just a little off.
 Honestly, I might just go back and fix that. It's bothering me now that I think
 about it. We hate hardcoding in this house.
 
+> UPDATE: Did this. Just made the sequence a string (`'roygbv'`) and replaced
+> all calls to `LOC.keys()` with `SEQ` as an iterable. Made the `LOC` dict with
+> dict comprehension instead of hardcoding it like a loser. Vibes are a bit more
+> back.
+
 Then the transformation of the sequence is just sorting in reverse waypoint
 order; the most you can move at any given time is `N_STATES` units, so you'll
 move the most if you just do full loops repeatedly. Then you move `N_STATES - 1`
