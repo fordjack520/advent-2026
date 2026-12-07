@@ -1,7 +1,7 @@
 import textwrap
 
 
-def count_squares(str_in: str):
+def count_squares(str_in: str, rotate=False):
     n_squares = 0
     lines = str_in.split()
 
@@ -102,11 +102,86 @@ if __name__ == "__main__":
 
     for map, expected in zip(test_maps, test_sqct):
         count = count_squares(map)
-        assert count == expected, (
-            f"Expected {expected}, got {count}"
-        )
+        assert count == expected, f"Expected {expected}, got {count}"
 
     with open("inputs/day03.txt", "r") as f:
         input_str = f.read()
 
     print(f"Map contains {count_squares(input_str)} squares")
+
+    test_maps = [
+        textwrap.dedent("""\
+        #...#
+        .....
+        .....
+        .....
+        #...#
+    """),
+        textwrap.dedent("""\
+        .#...
+        ....#
+        .....
+        #....
+        ...#.
+    """),
+        textwrap.dedent("""\
+        ..#..
+        .....
+        #...#
+        .....
+        ..#..
+    """),
+        textwrap.dedent("""\
+        ....#..
+        .......
+        #......
+        .......
+        ......#
+        .......
+        ..#....
+    """),
+        textwrap.dedent("""\
+        #..#..#
+        .......
+        .......
+        #..#..#
+        .......
+        .......
+        #..#..#
+    """),
+        textwrap.dedent("""\
+        ..#....
+        ....#..
+        .#....#
+        ...#...
+        #....#.
+        ..#....
+        ....#..
+    """),
+        textwrap.dedent("""\
+        #.###
+        .##.#
+        ##.##
+        .#.#.
+        .##.#
+    """),
+        textwrap.dedent("""\
+        #######
+        #######
+        #######
+        #######
+        #######
+        #######
+        #######
+    """),
+    ]
+
+    test_sqct = [1, 1, 1, 1, 6, 6, 5, 196]
+
+    for map, expected in zip(test_maps, test_sqct):
+        count = count_squares(map, rotate=True)
+        assert count == expected, f"Expected {expected}, got {count}"
+
+    print(
+        f"With rotations, map contains {count_squares(input_str, rotate=True)} squares"
+    )
